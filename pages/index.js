@@ -91,7 +91,7 @@ export default function Home() {
                   Deinen Kopf machen wir zur Hauptsache.
                 </p>
                 <a
-                  href='/assets/RAUMZEIT_Preisliste_10.2024_A4.pdf'
+                  href='/assets/RAUMZEIT_Preisliste_12.2026_A4.pdf'
                   target='_blank'
                   rel='noopener'
                   className={`tracking-widest text-lg bg-white px-6 py-1 xl:text-2xl`}
@@ -117,7 +117,7 @@ export default function Home() {
                 Deinen Kopf machen wir zur Hauptsache.
               </p>
               <a
-                href='/assets/RAUMZEIT_Preisliste_10.2024_A4.pdf'
+                href='/assets/RAUMZEIT_Preisliste_12.2026_A4.pdf'
                 target='_blank'
                 rel='noopener'
                 className={`tracking-widest text-lg bg-white px-6 py-1 xl:text-2xl`}
